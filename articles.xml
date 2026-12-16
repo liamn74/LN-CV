@@ -2,21 +2,11 @@
 <!-- One <article> per piece. Use &amp; for "&". Dates are YYYY-MM-DD. -->
 <articles>
   <article>
-    <title>Sample: an article published elsewhere</title>
-    <date>2026-12-01</date>
-    <author>Liam Nichols</author>
-    <source>Publication name</source>
-    <description>A one or two sentence summary. Replace this sample.</description>
-    <link>https://example.com</link>
-  </article>
-  <article>
-    <title>Sample: an article hosted right here</title>
-    <date>2026-11-01</date>
-    <author>Liam Nichols</author>
-    <description>Leave out the link and add a body instead.</description>
-    <body>
-      <p>First paragraph of your article.</p>
-      <p>Second paragraph.</p>
-    </body>
+    <title>‘It’s going to be a tough year’: Whitby Public Library asks council for 5.9% increase over 2026 budget for coming year</title>
+    <date>2026-12-10</date>
+    <author>Tim Kelly</author>
+    <source>Whitby This Week</source>
+    <description>The library board chair and CEO warned of cuts to services if a full increase was not realized in the 2027 budget.</description>
+    <link>https://www.durhamregion.com/news/council/whitby-public-library-asks-for-5-9-increase-for-2027-budget/article_f36fc737-58df-586e-a99e-386c1daf5364.html</link>
   </article>
 </articles>
